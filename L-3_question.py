@@ -1101,3 +1101,90 @@
 #     print("Both are equal")
 
 
+# You are given the stock price for 3 consecutive days (P1, P2, P3)
+
+# The Goal:
+
+# If the price is strictly increasing, print "Strong Buy".
+
+# If the price is strictly decreasing, print "Strong Sell".
+
+# If the price went up then down, print "Hold - Peak reached".
+
+# If the price went down then up, print "Hold - Bottom reached".
+
+# Example
+
+# If p1 = 10, p2 = 20, p3 = 30, Then Print "Strong Buy"
+# If p1=10, p2 = 5, p3 = 3, Then Print "Strong Sell"
+# If p1 = 10, p2 = 20, p3 = 5, Then Print "Hold - Peak Reached"
+# If p1 = 20, p2 = 5, p3 = 15, Then Print "Hold - bottom reached”
+
+
+
+
+
+# p1 = 10
+# p2 = 20
+# p3 = 30
+
+# if (p1 < p2 and p2 < p3):
+#     print("Strong Buy")
+        
+# elif (p1 > p2 and p2 > p3):
+#     print("Strong Sell")
+        
+# elif (p1 < p2 and p2 > p3):
+#     print("Hold - Peak reached")
+        
+# elif (p1 > p2 and p2 < p3):
+#     print("Hold - Bottom reached")
+    
+
+# You are given a list of integers.
+# Find and print an index i such that:
+
+# num_list[i] == i
+
+# Rules
+# If multiple such indices exist, print the first one.
+
+# If no such index exists, print -1.
+
+# Input:
+
+# num_list = [-3, 0, 2, 3, 10]
+
+# output:
+
+# 2
+
+# Explanation:
+
+# At index 2, value = 2 → matches index
+
+# For example:
+
+# Test	Result
+# find_index([-10, -5, 0, 3, 7])
+# 3
+# find_index([-3, 0, 2, 3, 10])
+# 2
+
+
+
+
+# def find_index(num_list):
+    
+    
+
+#     for i in range(len(num_list)):
+#         if num_list[i] == i:
+#             print(num_list[i])
+#             break
+#     else:
+#             print("-1")
+
+
+
+
